@@ -81,8 +81,9 @@ root@mazbahul:~# ls writeups/
 root@mazbahul:~# ls certs/
 ```
 
-- 🏅 Your certificate name | Issuer | 2026
-- 🏅 Another certificate | Issuer | 2026
+- 🏅 **Hacker Holidays: Byte Lotus** | TryHackMe | Aug 2026 | `THM-S9JE9WLEKH`
+- 🏅 **Pre Security Learning Path** | TryHackMe | Jul 2026 | `THM-QJ5ZJZUPQS`
+- 🏅 **Cyber Security** | Arena Web Security | 2025 | `A53W1407S038`
 
 ---
 
