@@ -57,6 +57,7 @@ root@mazbahul:~# ls bug-hunting/
 | Finding | Severity | Status | Details |
 |---|---|---|---|
 | Client-side price manipulation in checkout flow (CWE-602) | 🟡 Medium (5.0) | Duplicate | Private report, details withheld |
+| Hardcoded OAuth credentials exposed in a public repository (CWE-798) | 🟡 Medium | Duplicate | Private report, details withheld |
 
 > More findings will be added once they are fixed or cleared for disclosure.
 
