@@ -9,7 +9,7 @@
 <br>
 
 <a href="https://tryhackme.com/p/mazbahulislam036"><img src="https://img.shields.io/badge/TryHackMe-mazbahulislam036-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
-<a href="https://medium.com/@mazbahulislam036"><img src="https://img.shields.io/badge/Medium-Writeups-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://medium.com/@Mazbahulislam"><img src="https://img.shields.io/badge/Medium-Writeups-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
 <a href="mailto:mazbahulislam036@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-39ff88?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
 <a href="https://MazbahulIslam.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit-3fd0ff?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio"/></a>
 
@@ -22,7 +22,7 @@ root@mazbahul:~# cat about.txt
 ```
 
 - 🔐 Cybersecurity specialist focused on **web application security** and **bug bounty hunting**
-- 📝 I publish writeups and walkthroughs on [Medium](https://medium.com/@mazbahulislam036)
+- 📝 I publish writeups and walkthroughs on [Medium](https://medium.com/@Mazbahulislam)
 - 🎯 I practice on [TryHackMe](https://tryhackme.com/p/mazbahulislam036) and real bug bounty programs
 - 🌐 Portfolio: [MazbahulIslam.github.io/portfolio](https://MazbahulIslam.github.io/portfolio)
 - 📫 Reach me: **mazbahulislam036@gmail.com**
@@ -70,9 +70,7 @@ root@mazbahul:~# ls writeups/
 ```
 
 <!-- BLOG-POST-LIST:START -->
-- [Your Medium article title](https://medium.com/@mazbahulislam036)
-- [Another article title](https://medium.com/@mazbahulislam036)
-- [Third article title](https://medium.com/@mazbahulislam036)
+- [My first steps in Linux: exploring a forgotten machine with TryHackMe](https://medium.com/@mazbahulislam036/my-first-steps-in-linux-exploring-a-forgotten-machine-with-tryhackme-df57508e782d)
 <!-- BLOG-POST-LIST:END -->
 
 ---
